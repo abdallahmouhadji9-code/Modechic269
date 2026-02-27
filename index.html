@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mode Chic 269</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🛍️ Mode Chic 269</h1>
+  <p>Boutique en ligne - Mode & Accessoires</p>
+</header>
+
+<main class="products">
+
+  <div class="card">
+    <img id="img1" src="https://via.placeholder.com/300x300?text=Ensemble+Long" alt="Ensemble long">
+    <h3>Ensemble long</h3>
+    <p>13 000 FC</p>
+    <button onclick="addToCart('Ensemble long',13000)">Ajouter au panier</button>
+    <input type="file" accept="image/*" onchange="loadImage(event,'img1')">
+  </div>
+
+  <div class="card">
+    <img id="img2" src="https://via.placeholder.com/300x300?text=Pantalon" alt="Pantalon">
+    <h3>Pantalon</h3>
+    <p>6 500 FC</p>
+    <button onclick="addToCart('Pantalon',6500)">Ajouter au panier</button>
+    <input type="file" accept="image/*" onchange="loadImage(event,'img2')">
+  </div>
+
+  <div class="card">
+    <img id="img3" src="https://via.placeholder.com/300x300?text=Ensemble+Court" alt="Ensemble court">
+    <h3>Ensemble court</h3>
+    <p>11 000 FC</p>
+    <button onclick="addToCart('Ensemble court',11000)">Ajouter au panier</button>
+    <input type="file" accept="image/*" onchange="loadImage(event,'img3')">
+  </div>
+
+  <div class="card">
+    <img id="img4" src="https://via.placeholder.com/300x300?text=Tennis" alt="Tennis">
+    <h3>Tennis</h3>
+    <p>10 000 FC</p>
+    <button onclick="addToCart('Tennis',10000)">Ajouter au panier</button>
+    <input type="file" accept="image/*" onchange="loadImage(event,'img4')">
+  </div>
+
+  <div class="card">
+    <img id="img5" src="https://via.placeholder.com/300x300?text=AirPods" alt="AirPods">
+    <h3>AirPods</h3>
+    <p>2 500 FC</p>
+    <button onclick="addToCart('AirPods',2500)">Ajouter au panier</button>
+    <input type="file" accept="image/*" onchange="loadImage(event,'img5')">
+  </div>
+
+  <div class="card">
+    <img id="img6" src="https://via.placeholder.com/300x300?text=T-shirt" alt="T-shirt">
+    <h3>T-shirt</h3>
+    <p>3 000 FC</p>
+    <button onclick="addToCart('T-shirt',3000)">Ajouter au panier</button>
+    <input type="file" accept="image/*" onchange="loadImage(event,'img6')">
+  </div>
+
+  <div class="card">
+    <img id="img7" src="https://via.placeholder.com/300x300?text=Hidjabe" alt="Hidjabe">
+    <h3>Hidjabe</h3>
+    <p>12 500 FC</p>
+    <button onclick="addToCart('Hidjabe',12500)">Ajouter au panier</button>
+    <input type="file" accept="image/*" onchange="loadImage(event,'img7')">
+  </div>
+
+  <div class="card">
+    <img id="img8" src="https://via.placeholder.com/300x300?text=Ensemble+Complet" alt="Ensemble complet">
+    <h3>Ensemble complet</h3>
+    <p>20 000 FC</p>
+    <button onclick="addToCart('Ensemble complet',20000)">Ajouter au panier</button>
+    <input type="file" accept="image/*" onchange="loadImage(event,'img8')">
+
+</main>
+
+<section class="cart">
+  <h2>🛒 Panier</h2>
+  <ul id="cartItems"></ul>
+  <h3>Total : <span id="total">0</span> FC</h3>
+  <button onclick="order()">Commander via WhatsApp</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
